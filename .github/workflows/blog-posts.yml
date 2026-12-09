@@ -1,0 +1,20 @@
+name: Update latest blog posts
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # daily, 06:45 Nepal time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://ashoklamichhane.com.np/feed.xml"
+          max_post_count: 5
+          commit_message: "chore: update latest blog posts"
