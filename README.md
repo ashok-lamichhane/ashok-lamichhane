@@ -51,6 +51,7 @@ These run on their own, right now — the badges are live.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**AI Automation Workflows**](https://github.com/ashok-lamichhane/ai-automation-workflows) | Importable n8n workflows & Power Automate flows: AI email triage, RAG chatbot, invoice extraction | n8n, Power Automate, OpenAI, RAG |
 | [**24 HR Tech Update**](https://github.com/ashok-lamichhane/tech-news-automation) | Fully automated daily tech-news designer & publisher | Python, NLP, GitHub Actions, Telegram |
 | [**BhasaBODH**](https://github.com/ashok-lamichhane/BhasaBODH-Nepali-Text-Processor) | Nepali LLM for understanding & sentiment in Devanagari + Romanized text | BLOOMZ-3B, QLoRA, PEFT |
 | [**SIP Info Hub**](https://github.com/ashok-lamichhane/Sip_Info_Hub) | Self-updating guide to SIPs in Nepal · [live](https://smartaichoice.me) | Scheduled data pipeline, GitHub Pages |
