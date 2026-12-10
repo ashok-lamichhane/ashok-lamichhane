@@ -262,18 +262,19 @@ def collect():
 def stats(t, s):
     W, H = 900, 262
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    o = svg_open(W, H, t, f"GitHub activity: {s['prs']} pull requests, {s['repos']} public repositories, "
-                          f"{s['scheduled']} scheduled automations")
+    o = svg_open(W, H, t, f"GitHub activity: {s['contrib']} contributions in the last year, {s['commits']} commits, "
+                          f"{s['prs']} pull requests, {s['scheduled']} scheduled automations")
     o += canvas(16, 16, 868, 230, t)
     o += txt(40, 50, "Execution log", 16, t["text"], 700)
     o += txt(158, 50, "· GitHub activity", 12.5, t["muted"])
     o += check(700, 45, t, 8)
     o += txt(714, 50, f"Success · {today}", 12, t["ok"], 600, family=MONO)
-    rows = [("Pull requests opened", s["prs"]), ("Public repositories", s["repos"]),
+    rows = [("Contributions · last 12 months", s["contrib"]), ("Commits · last 12 months", s["commits"]),
+            ("Pull requests opened", s["prs"]), ("Public repositories", s["repos"]),
             ("Scheduled automations running", s["scheduled"])]
     for i, (label, val) in enumerate(rows):
-        y = 104 + i * 44
-        o += f'<line x1="70" y1="{y + 9}" x2="70" y2="{y + 35}" stroke="{t["border"]}"/>' if i < len(rows) - 1 else ""
+        y = 86 + i * 31
+        o += f'<line x1="70" y1="{y + 15}" x2="70" y2="{y + 31 - 15}" stroke="{t["border"]}"/>' if i < 4 else ""
         o += check(70, y, t, 8)
         o += txt(88, y + 4.5, label, 13, t["text"])
         o += txt(440, y + 4.5, f"{val:,}", 14, t["text"], 700, family=MONO, anchor="end")
