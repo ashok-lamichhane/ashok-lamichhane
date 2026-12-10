@@ -1,42 +1,62 @@
-<h1 align="center">Hi, I'm Ashok Lamichhane 👋</h1>
-<p align="center">
-  <b>AI Engineer @ Jyoti Bikash Bank</b> · Computer Engineer · Kathmandu, Nepal 🇳🇵<br/>
-  Building practical AI for banking, fintech and the Nepali language.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://ashoklamichhane.com.np"><img src="https://img.shields.io/badge/Website-ashoklamichhane.com.np-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://ashoklamichhane.com.np/blog/"><img src="https://img.shields.io/badge/Blog-AI%20%26%20Tech-FF5722?style=flat-square&logo=rss&logoColor=white" alt="Blog"/></a>
-  <a href="https://x.com/AshokLamichane"><img src="https://img.shields.io/badge/X-@AshokLamichane-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Ashok Lamichhane, AI and Automation Engineer, drawn as an automation workflow">
+</picture>
 
----
+[![Website](https://img.shields.io/badge/ashoklamichhane.com.np-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ashoklamichhane.com.np)
+[![Blog](https://img.shields.io/badge/Blog-AI%20%26%20Automation-FF6D5A?style=for-the-badge&logo=rss&logoColor=white)](https://ashoklamichhane.com.np/blog/)
+[![X](https://img.shields.io/badge/@AshokLamichane-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AshokLamichane)
 
-### 🧠 What I work on
+</div>
 
-- **Applied ML in banking & fintech** – transaction categorization, spending prediction, customer-feedback sentiment, analytics
-- **NLP for Nepali** – co-building [BhasaBODH](https://github.com/ashok-lamichhane/BhasaBODH-Nepali-Text-Processor), a BLOOMZ-3B model fine-tuned with QLoRA for Devanagari & Romanized Nepali
-- **LLM apps & automation** – pipelines that fetch, rank, summarize and publish content on a schedule
-- **Full-stack delivery** – shipping models behind real products (MERN, Flutter)
+```yaml
+engineer:   Ashok Lamichhane — AI & Automation Engineer @ Jyoti Bikash Bank, Kathmandu 🇳🇵
+builds:     n8n workflows · Power Automate flows · AI agents · RAG · ML pipelines
+believes:   "If you did it twice by hand, it should be a workflow."
+```
 
-### 🛠️ Tech stack
+## ⚡ Trigger → Workflow → Outcome
 
-**AI / ML:** Python · PyTorch · TensorFlow/Keras · Hugging Face Transformers · PEFT/QLoRA · scikit-learn · LLM APIs<br/>
-**Data:** pandas · NumPy · Matplotlib · Seaborn · Plotly · SQL · MongoDB<br/>
-**Engineering:** FastAPI/Express · React · Node.js · Flutter · Docker · GitHub Actions · Linux
+| Trigger | Workflow I build | Outcome |
+|---|---|---|
+| 📧 Email or form arrives | **Power Automate** → AI extracts the data → SharePoint / Excel → approval in Teams | No manual data entry, full audit trail |
+| 💬 Customer asks a question | **n8n** AI agent with RAG over company documents → answer, or hand off to a human | 24/7 answers grounded in your own data |
+| ⏰ Every morning | **Python + GitHub Actions** → fetch → rank with NLP → design → publish | Daily content with zero manual work ([live below](#-live-automations)) |
+| 🏦 New transactions | **ML models** categorize and flag them → reports and dashboards | Faster insight for finance teams |
+| 🔗 Webhook / app event | **n8n · Make · Power Automate** sync CRM, sheets and databases, notify Teams / Telegram | Systems that talk to each other |
 
-### 🚀 Featured projects
+## 🟢 Live automations
+
+These run on their own, right now — the badges are live.
+
+| Automation | What it does | Runs | Status |
+|---|---|---|---|
+| [**24 HR Tech Update**](https://github.com/ashok-lamichhane/tech-news-automation) | 30 RSS feeds → NLP de-duplication & ranking → bilingual image → Telegram | Daily, 08:00 NPT | [![status](https://github.com/ashok-lamichhane/tech-news-automation/actions/workflows/daily.yml/badge.svg)](https://github.com/ashok-lamichhane/tech-news-automation/actions/workflows/daily.yml) |
+| [**SIP Info Hub data refresh**](https://github.com/ashok-lamichhane/Sip_Info_Hub) | Pulls Nepali mutual-fund data and redeploys [smartaichoice.me](https://smartaichoice.me) | Daily, 00:00 NPT | [![status](https://github.com/ashok-lamichhane/Sip_Info_Hub/actions/workflows/refresh-data.yml/badge.svg)](https://github.com/ashok-lamichhane/Sip_Info_Hub/actions/workflows/refresh-data.yml) |
+| **Blog → profile sync** | Puts my newest blog posts on this page | Daily | [![status](https://github.com/ashok-lamichhane/ashok-lamichhane/actions/workflows/blog-posts.yml/badge.svg)](https://github.com/ashok-lamichhane/ashok-lamichhane/actions/workflows/blog-posts.yml) |
+| **Profile execution log** | Redraws the stats card at the bottom of this page | Daily | [![status](https://github.com/ashok-lamichhane/ashok-lamichhane/actions/workflows/profile-stats.yml/badge.svg)](https://github.com/ashok-lamichhane/ashok-lamichhane/actions/workflows/profile-stats.yml) |
+
+## 🧩 Node palette
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/palette-dark.svg">
+  <img src="assets/palette-light.svg" alt="Tools: n8n, Power Automate, Make, Zapier, GitHub Actions, AI agents, RAG, LLM APIs, LangChain, Hugging Face, Microsoft 365 connectors, Python, SQL">
+</picture>
+
+## 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**24 HR Tech Update**](https://github.com/ashok-lamichhane/tech-news-automation) | Fully automated daily tech-news designer & publisher | Python, NLP, GitHub Actions, Telegram |
 | [**BhasaBODH**](https://github.com/ashok-lamichhane/BhasaBODH-Nepali-Text-Processor) | Nepali LLM for understanding & sentiment in Devanagari + Romanized text | BLOOMZ-3B, QLoRA, PEFT |
+| [**SIP Info Hub**](https://github.com/ashok-lamichhane/Sip_Info_Hub) | Self-updating guide to SIPs in Nepal · [live](https://smartaichoice.me) | Scheduled data pipeline, GitHub Pages |
 | [**Transaction Categorization**](https://github.com/ashok-lamichhane/Transaction-Categorization-Project---ML-Supervised-Models) | Classifies Nepali bank transactions into spending categories | scikit-learn |
 | [**User Spending Prediction**](https://github.com/ashok-lamichhane/User-Spending-Prediction-Project-using-RNNs) | Forecasts user spend from transaction history | RNN / LSTM |
-| [**Customer Feedback Sentiment**](https://github.com/ashok-lamichhane/Customer-Feedback-Sentiment-Analysis-using-Bi-LSTM) | Sentiment classifier for customer reviews | Bi-LSTM, Keras |
-| [**EDOS Classification**](https://github.com/ashok-lamichhane/EDOS_Classification_using_Bi-LSTM) | Detecting online sexism (SemEval EDOS) | Bi-LSTM, NLP |
 | [**RentEase Nepal**](https://github.com/ashok-lamichhane/Rentease_Nepal) | Live property-rental platform · [demo](https://rentease-nepal.vercel.app) | MERN, OAuth |
 
-### ✍️ Latest from my blog
+## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
 - [UAT and VAPT Testing Explained: Why Both Matter Before Software Goes Live](https://ashoklamichhane.com.np/blog/uat-and-vapt-testing-explained)
 - [Using AI to Stop Attacks and Data Leaks Before They Happen: A Practical Defence Guide](https://ashoklamichhane.com.np/blog/ai-for-cybersecurity-prevent-data-leaks)
@@ -45,12 +65,13 @@
 - [The Attention Mechanism Explained: How It Works, Where It&#39;s Used, and Why It Matters](https://ashoklamichhane.com.np/blog/attention-mechanism-explained)
 <!-- BLOG-POST-LIST:END -->
 
-### 📊 GitHub stats
+## 📊 Execution log
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ashok-lamichhane&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashok-lamichhane&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="GitHub activity: contributions, commits, pull requests, repositories, scheduled automations and languages">
+</picture>
 
 ---
-<p align="center"><i>Open to collaboration on AI for finance and Nepali NLP — reach out via my <a href="https://ashoklamichhane.com.np">website</a>.</i></p>
+
+<p align="center"><b>Have a process that eats hours every week?</b> Let's turn it into a workflow — reach me through <a href="https://ashoklamichhane.com.np">my website</a>.</p>
