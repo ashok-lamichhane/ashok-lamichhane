@@ -7,14 +7,16 @@
 
 [![Website](https://img.shields.io/badge/ashoklamichhane.com.np-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ashoklamichhane.com.np)
 [![Blog](https://img.shields.io/badge/Blog-AI%20%26%20Automation-FF6D5A?style=for-the-badge&logo=rss&logoColor=white)](https://ashoklamichhane.com.np/blog/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-lamichhane1)
 [![X](https://img.shields.io/badge/@AshokLamichane-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AshokLamichane)
 
 </div>
 
 ```yaml
-engineer:   Ashok Lamichhane — AI & Automation Engineer @ Jyoti Bikash Bank, Kathmandu 🇳🇵
-builds:     n8n workflows · Power Automate flows · AI agents · RAG · ML pipelines
-believes:   "If you did it twice by hand, it should be a workflow."
+role:     AI & Automation Engineer @ Jyoti Bikash Bank
+based:    Kathmandu, Nepal 🇳🇵
+builds:   n8n · Power Automate · AI agents · RAG · ML
+motto:    "Done it twice by hand? Make it a workflow."
 ```
 
 ## ⚡ Trigger → Workflow → Outcome
