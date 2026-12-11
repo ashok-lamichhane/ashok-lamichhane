@@ -28,6 +28,7 @@ THEMES = {
                   text="#1f2328", muted="#59636e", edge="#9aa4af", ok="#1a7f37", okbg="#dafbe1"),
 }
 TRIGGER, AI, LOGIC, N8N, MSFT, PY = "#ff6d5a", "#8b5cf6", "#f59e0b", "#ea4b71", "#0f6cbd", "#14b8a6"
+AGENTIC = "#6366f1"
 
 
 def svg_open(w, h, t, title):
@@ -101,6 +102,14 @@ def icon_arrow(cx, cy):
             f'<path d="M{cx - 9},{cy + 9} H{cx + 9}" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>')
 
 
+def icon_spark(cx, cy):
+    """Three linked agents: a small network of nodes."""
+    pts = [(cx, cy - 8), (cx - 8, cy + 6), (cx + 8, cy + 6)]
+    lines = "".join(f'<line x1="{a[0]}" y1="{a[1]}" x2="{b[0]}" y2="{b[1]}" stroke="#fff" stroke-width="1.8"/>'
+                    for a, b in ((pts[0], pts[1]), (pts[1], pts[2]), (pts[2], pts[0])))
+    return lines + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#fff"/>' for x, y in pts)
+
+
 def icon_code(cx, cy):
     return (f'<path d="M{cx - 4},{cy - 7} L{cx - 10},{cy} L{cx - 4},{cy + 7} M{cx + 4},{cy - 7} L{cx + 10},{cy} '
             f'L{cx + 4},{cy + 7}" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
@@ -168,7 +177,7 @@ def hero(t):
     o += txt(300, cy + 27, "reason → act", 10, t["muted"], family=MONO)
     o += node(474, cy - 30, 132, 60, LOGIC, "Route", "by use-case", t, icon_switch)
     outs = ((N8N, "n8n workflows", "self-hosted · AI agents", icon_flow),
-            (MSFT, "Power Automate", "Microsoft 365 · approvals", icon_arrow),
+            (AGENTIC, "Agentic AI Systems", "multi-agent · tool use", icon_spark),
             (PY, "Python & ML", "pipelines · GitHub Actions", icon_code))
     for (color, title, sub, ic), yc in zip(outs, (172, 232, 292)):
         o += node(648, yc - 25, 198, 50, color, title, sub, t, ic)
