@@ -61,11 +61,11 @@ These run on their own, right now — the badges are live.
 
 ## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [n8n, the Automation King: Turn Boring Manual Work into Workflows That Run Themselves](https://ashoklamichhane.com.np/blog/n8n-automation-king)
 - [The Hidden Risks of Using Free AI Tools in Banks and Financial Institutions &lpar;BFIs&rpar;](https://ashoklamichhane.com.np/blog/risks-of-free-ai-tools-in-banks)
 - [The AI Era, 2020–2025: The Biggest AI News Year by Year &lpar;and What I&#39;d Do Next&rpar;](https://ashoklamichhane.com.np/blog/ai-news-timeline-2020-2025)
 - [UAT and VAPT Testing Explained: Why Both Matter Before Software Goes Live](https://ashoklamichhane.com.np/blog/uat-and-vapt-testing-explained)
 - [Using AI to Stop Attacks and Data Leaks Before They Happen: A Practical Defence Guide](https://ashoklamichhane.com.np/blog/ai-for-cybersecurity-prevent-data-leaks)
-- [Is Claude Pro Worth $20 a Month? Honest Benefits, Limits and How It Compares](https://ashoklamichhane.com.np/blog/is-claude-pro-worth-it)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 Execution log
