@@ -61,11 +61,11 @@ These run on their own, right now — the badges are live.
 
 ## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [What Is SEO? Why It Matters for Website Ranking and Reaching More People](https://ashoklamichhane.com.np/blog/seo-importance-website-ranking)
 - [Why GPU Servers Matter for Banks and Big Financial Institutions](https://ashoklamichhane.com.np/blog/gpu-servers-in-banks)
 - [NLP vs Computer Vision: The Difference and Real-World Applications](https://ashoklamichhane.com.np/blog/nlp-vs-computer-vision)
 - [Meta Down Today: Why Instagram, Facebook and WhatsApp Went Offline, and How Long Recovery Took](https://ashoklamichhane.com.np/blog/meta-outage-december-2026)
 - [What Is an API? A Plain-English Guide to APIs and API Security](https://ashoklamichhane.com.np/blog/what-is-an-api-and-api-security)
-- [n8n, the Automation King: Turn Boring Manual Work into Workflows That Run Themselves](https://ashoklamichhane.com.np/blog/n8n-automation-king)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 Execution log
