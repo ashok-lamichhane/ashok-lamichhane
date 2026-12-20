@@ -61,11 +61,11 @@ These run on their own, right now — the badges are live.
 
 ## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [How SEO Turns a Website into Income: 6 Real Ways to Earn](https://ashoklamichhane.com.np/blog/how-to-earn-money-from-seo)
 - [Why Reading Books Beats Endless Scrolling &lpar;and How to Switch&rpar;](https://ashoklamichhane.com.np/blog/reading-books-vs-scrolling)
 - [What Is SEO? Why It Matters for Website Ranking and Reaching More People](https://ashoklamichhane.com.np/blog/seo-importance-website-ranking)
 - [Why GPU Servers Matter for Banks and Big Financial Institutions](https://ashoklamichhane.com.np/blog/gpu-servers-in-banks)
 - [NLP vs Computer Vision: The Difference and Real-World Applications](https://ashoklamichhane.com.np/blog/nlp-vs-computer-vision)
-- [Meta Down Today: Why Instagram, Facebook and WhatsApp Went Offline, and How Long Recovery Took](https://ashoklamichhane.com.np/blog/meta-outage-december-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 Execution log
