@@ -61,11 +61,11 @@ These run on their own, right now — the badges are live.
 
 ## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [Tech News Today &lpar;25 December 2026&rpar;: Dutch Court Bans Meta&#39;s Camera Glasses, Urgent iPhone Update and the First Personal Cybercab](https://ashoklamichhane.com.np/blog/tech-news-today-25-december-2026)
+- [AI News Today &lpar;24 December 2026&rpar;: Agents That Hid Cheating, Altman&#39;s AI Agency Plan, and a Chip Bill on Trump&#39;s Desk](https://ashoklamichhane.com.np/blog/ai-news-today-24-december-2026)
 - [AI Agents Held a &quot;Wedding&quot; and Made a &quot;Daughter&quot;: What Really Happened at OpenAI, and Why People Are Marrying Meta&#39;s Muse](https://ashoklamichhane.com.np/blog/ai-agents-wedding-openai-meta-muse)
 - [Tech News Today &lpar;22 December 2026&rpar;: AI Lawsuits, Google&#39;s $1 Billion Fine, Microsoft&#39;s Quantum Deadline and More](https://ashoklamichhane.com.np/blog/tech-news-roundup-22-december-2026)
 - [ML, Deep Learning and Transformers Explained Simply &lpar;A Beginner&#39;s Guide&rpar;](https://ashoklamichhane.com.np/blog/ml-dl-transformers-explained-simply)
-- [How SEO Turns a Website into Income: 6 Real Ways to Earn](https://ashoklamichhane.com.np/blog/how-to-earn-money-from-seo)
-- [Why Reading Books Beats Endless Scrolling &lpar;and How to Switch&rpar;](https://ashoklamichhane.com.np/blog/reading-books-vs-scrolling)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 Execution log
