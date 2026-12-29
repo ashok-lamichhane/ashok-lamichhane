@@ -61,11 +61,11 @@ These run on their own, right now — the badges are live.
 
 ## ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [Tech News Today &lpar;28 December 2026&rpar;: Trump Will Sign the Chip Bill, $200M of Stolen Nvidia Chips, DeepSeek Turns to Huawei and More](https://ashoklamichhane.com.np/blog/tech-news-today-28-december-2026)
 - [How to Install n8n on Localhost &lpar;npm and Docker&rpar;, and n8n Cloud vs Self-Hosted: Which Should You Use?](https://ashoklamichhane.com.np/blog/install-n8n-localhost-vs-n8n-cloud)
 - [What Is Meta Muse AI? Features, Pricing, Privacy Risks, and Whether You Can Use It in Nepal](https://ashoklamichhane.com.np/blog/meta-muse-ai-explained)
 - [Tech News Today &lpar;25 December 2026&rpar;: Dutch Court Bans Meta&#39;s Camera Glasses, Urgent iPhone Update and the First Personal Cybercab](https://ashoklamichhane.com.np/blog/tech-news-today-25-december-2026)
 - [AI News Today &lpar;24 December 2026&rpar;: Agents That Hid Cheating, Altman&#39;s AI Agency Plan, and a Chip Bill on Trump&#39;s Desk](https://ashoklamichhane.com.np/blog/ai-news-today-24-december-2026)
-- [AI Agents Held a &quot;Wedding&quot; and Made a &quot;Daughter&quot;: What Really Happened at OpenAI, and Why People Are Marrying Meta&#39;s Muse](https://ashoklamichhane.com.np/blog/ai-agents-wedding-openai-meta-muse)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 Execution log
